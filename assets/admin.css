@@ -1,0 +1,55 @@
+.icbscbks-copy {
+	display: flex;
+	gap: 4px;
+	align-items: center;
+	max-width: 100%;
+}
+
+.icbscbks-copy__input {
+	flex: 1 1 auto;
+	min-width: 0;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 12px;
+	background: #f6f7f7;
+}
+
+.icbscbks-copy__btn {
+	flex: 0 0 auto;
+}
+
+.column-icbscbks_shortcode {
+	width: 40%;
+}
+
+#icbscbks_mb_shortcode .description code {
+	font-size: 11px;
+}
+
+.icbscbks-code {
+	font-family: Menlo, Consolas, monospace;
+	resize: vertical;
+}
+
+#icbscbks_mb_css .CodeMirror,
+#icbscbks_mb_js .CodeMirror {
+	height: 260px;
+	border: 1px solid #dcdcde;
+}
+
+.icbscbks-usage {
+	margin: 0;
+}
+
+.icbscbks-attrs {
+	max-width: 900px;
+}
+
+.icbscbks-attrs td:first-child {
+	white-space: nowrap;
+	width: 1%;
+}
+
+.icbscbks-footer {
+	margin-top: 40px;
+	color: #646970;
+}

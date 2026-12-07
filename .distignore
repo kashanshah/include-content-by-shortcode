@@ -1,0 +1,9 @@
+.git
+.gitignore
+.distignore
+.idea
+.DS_Store
+node_modules
+build
+tests
+.claude
