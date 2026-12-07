@@ -53,3 +53,11 @@
 	margin-top: 40px;
 	color: #646970;
 }
+
+#icbscbks_mb_shortcode .icbscbks-copy {
+	flex-wrap: wrap;
+}
+
+#icbscbks_mb_shortcode .icbscbks-copy__input {
+	flex-basis: 100%;
+}

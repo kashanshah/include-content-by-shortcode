@@ -133,6 +133,7 @@ function icbscbks_render_settings_page() {
 	?>
 	<div class="wrap icbscbks-settings">
 		<h1><?php esc_html_e( 'Include Content By Shortcode', 'include-content-by-shortcode' ); ?></h1>
+		<?php settings_errors(); ?>
 
 		<nav class="nav-tab-wrapper">
 			<a href="<?php echo esc_url( $base ); ?>" class="nav-tab <?php echo 'settings' === $tab ? 'nav-tab-active' : ''; ?>"><?php esc_html_e( 'Settings', 'include-content-by-shortcode' ); ?></a>
