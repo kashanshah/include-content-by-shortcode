@@ -83,7 +83,7 @@ function icbscbks_render_code_box( $post, $field, $meta_key, $placeholder, $help
 	}
 
 	printf(
-		'<textarea name="%1$s" id="%1$s" class="icbscbks-code large-text code" rows="12" spellcheck="false" placeholder="%2$s"%3$s>%4$s</textarea>',
+		'<textarea name="%1$s" id="%1$s_field" class="icbscbks-code large-text code" rows="12" spellcheck="false" placeholder="%2$s"%3$s>%4$s</textarea>',
 		esc_attr( $field ),
 		esc_attr( $placeholder ),
 		$can_edit ? '' : ' readonly',

@@ -37,7 +37,7 @@
 		if ( ! settings || ! window.wp || ! wp.codeEditor ) {
 			return;
 		}
-		var boxes = { icbscbks_mb_css: settings.css, icbscbks_mb_js: settings.js };
+		var boxes = { icbscbks_mb_css_field: settings.css, icbscbks_mb_js_field: settings.js };
 		Object.keys( boxes ).forEach( function ( id ) {
 			var textarea = document.getElementById( id );
 			if ( textarea && boxes[ id ] && ! textarea.readOnly ) {
