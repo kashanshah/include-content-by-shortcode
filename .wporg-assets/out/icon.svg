@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE45C"/>
+      <stop offset="1" stop-color="#FFC928"/>
+    </linearGradient>
+    <symbol id="mini" viewBox="0 0 30 36">
+      <path d="M2.5 2.5h17l8 8v23h-25z" fill="#fff" stroke="#16161A" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M19.5 2.5v8h8" fill="none" stroke="#16161A" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M8 18h14M8 24h10" stroke="#16161A" stroke-width="3" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+
+  <rect width="256" height="256" fill="url(#bg)"/>
+  <circle cx="68" cy="135" r="104" fill="#fff" fill-opacity=".2"/>
+
+  <g transform="translate(-6 7)">
+  <!-- Source document -->
+  <rect x="40" y="52" width="80" height="112" rx="9" fill="#fff" stroke="#16161A" stroke-width="9"/>
+  <path d="M22 80h54l22 22v88H22z" fill="#fff" stroke="#16161A" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M76 80v22h22" fill="#FFE45C" stroke="#16161A" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M38 126h42M38 146h42M38 166h28" stroke="#16161A" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- Shortcode brackets around the copies -->
+  <path d="M146 72h-10v112h10" fill="none" stroke="#C8102E" stroke-width="9" stroke-linecap="square"/>
+  <path d="M236 72h10v112h-10" fill="none" stroke="#C8102E" stroke-width="9" stroke-linecap="square"/>
+
+  <!-- Copies: 3 x 3 grid -->
+  <use href="#mini" x="151" y="80" width="24" height="29"/>
+  <use href="#mini" x="179" y="80" width="24" height="29"/>
+  <use href="#mini" x="207" y="80" width="24" height="29"/>
+  <use href="#mini" x="151" y="114" width="24" height="29"/>
+  <use href="#mini" x="179" y="114" width="24" height="29"/>
+  <use href="#mini" x="207" y="114" width="24" height="29"/>
+  <use href="#mini" x="151" y="148" width="24" height="29"/>
+  <use href="#mini" x="179" y="148" width="24" height="29"/>
+  <use href="#mini" x="207" y="148" width="24" height="29"/>
+  </g>
+</svg>
